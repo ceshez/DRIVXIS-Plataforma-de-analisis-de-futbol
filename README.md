@@ -13,11 +13,11 @@ La version actual incluye:
 
 ## Demo en video
 
-[![Video de highlights de DRIVXIS](./docs/media/drivxis-highlights.jpg)](./docs/media/drivxis-highlights.mp4)
+[![Video de highlights de DRIVXIS](./docs/media/drivxis-highlights.gif)](./docs/media/drivxis-highlights.mp4)
 
-Recorrido de 73 segundos con narracion en ingles: landing, subida de un partido, progreso del analisis en vivo, video con seguimiento de jugadores y balon, metricas, reporte PDF y asistente de chat. [Ver el video (MP4)](./docs/media/drivxis-highlights.mp4).
+Vista previa sin sonido. El video completo dura 75 segundos y tiene narracion en ingles: landing, subida de un partido, progreso del analisis en vivo, video con seguimiento de jugadores y balon, metricas, reporte PDF y asistente de chat. [Ver el video completo (MP4)](./docs/media/drivxis-highlights.mp4).
 
-> Grabado con la app corriendo en local y datos de demostracion. El video del partido es simulado y la capa de seguimiento la dibuja el annotator del proyecto. La conversacion del chat es un ejemplo.
+> Grabado con la app corriendo en local y datos de demostracion. El clip del partido es un video de muestra procesado con un modelo de deteccion generico (YOLOX), no con el modelo entrenado del proyecto; la capa de seguimiento la dibuja el annotator del proyecto. La conversacion del chat es un ejemplo.
 
 ## Stack principal
 
