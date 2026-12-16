@@ -11,6 +11,14 @@ La version actual incluye:
 - Cola de analisis con YOLO/ONNX por defecto y NVIDIA LocateAnything-3B opcional para investigacion.
 - Persistencia con PostgreSQL y Prisma.
 
+## Demo en video
+
+[![Video de highlights de DRIVXIS](./docs/media/drivxis-highlights.jpg)](./docs/media/drivxis-highlights.mp4)
+
+Recorrido de 73 segundos con narracion en ingles: landing, subida de un partido, progreso del analisis en vivo, video con seguimiento de jugadores y balon, metricas, reporte PDF y asistente de chat. [Ver el video (MP4)](./docs/media/drivxis-highlights.mp4).
+
+> Grabado con la app corriendo en local y datos de demostracion. El video del partido es simulado y la capa de seguimiento la dibuja el annotator del proyecto. La conversacion del chat es un ejemplo.
+
 ## Stack principal
 
 - Next.js App Router + React + TypeScript
